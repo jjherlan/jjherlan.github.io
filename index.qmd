@@ -36,12 +36,12 @@ My goal is to bridge ecological theory and conservation practice, and to give ma
 ::: fact
 [PhD defense]{.k}
 
-[December 2026]{.v}
+[Passed, December 2026 (degree expected May 2027)]{.v}
 :::
 ::: fact
 [Field credentials]{.k}
 
-[AAUS scientific diver · NOAA MOCC]{.v}
+[AAUS scientific diver candidate · NOAA MOCC]{.v}
 :::
 :::
 
@@ -70,6 +70,8 @@ My goal is to bridge ecological theory and conservation practice, and to give ma
 ## Recent news
 
 <ul class="news">
+<li><span class="when">Mar 2027</span><span>I'm convening a special session at the 55th Benthic Ecology Meeting in Boston (March 15–18, 2027): <em>Tracking Individuals Through Space and Time: Advancing Statistical Models for Spatial Benthic Ecology</em>. Abstracts are due February 12. <a href="teaching.html#special-session">Session details</a>.</span></li>
+<li><span class="when">Dec 2026</span><span>Passed my PhD defense in Biology (Ecology, Evolutionary Biology, and Behavior) at The Graduate Center, CUNY.</span></li>
 <li><span class="when">Aug 2026</span><span>Spatial ecology of the Rapa Nui reefs published online in <em>Marine Ecology Progress Series</em>. <a href="https://doi.org/10.3354/meps15300">Read the paper</a>.</span></li>
 <li><span class="when">Aug 2026</span><span>Started as Research Associate with the North Atlantic Coast CESU, building a process model of marsh loss at Horseshoe Cove, Sandy Hook.</span></li>
 <li><span class="when">2026</span><span>2nd Place, Best Poster (Living Marine Resources and the Blue Economy), 12th Biennial Education and Science Forum, for habitat mapping of <em>Desmophyllum dianthus</em>.</span></li>
@@ -79,4 +81,4 @@ My goal is to bridge ecological theory and conservation practice, and to give ma
 
 ## Contact
 
-[jherlan@gradcenter.cuny.edu](mailto:jherlan@gradcenter.cuny.edu) · [Download CV (PDF)](files/Herlan_CV.pdf)
+[james.herlan76@login.cuny.edu](mailto:james.herlan76@login.cuny.edu) · [Download CV (PDF)](files/Herlan_CV.pdf)

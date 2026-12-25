@@ -37,7 +37,7 @@ website:
     left: "© 2026 James J. Herlan · Last updated December 2026"
     right:
       - icon: envelope
-        href: "mailto:jherlan@gradcenter.cuny.edu"
+        href: "mailto:james.herlan76@login.cuny.edu"
         aria-label: Email
       - icon: github
         href: "https://github.com/jjherlan"

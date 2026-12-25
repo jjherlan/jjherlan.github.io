@@ -13,8 +13,8 @@ Full citation details are also in my [CV](files/Herlan_CV.pdf). <!-- Add your Go
 <ul class="pubs">
 <li><span class="yr">2026</span>
   <strong>Herlan JJ</strong>, McTague SA, Staniczenko PPA, Loh JM, Santos R, James WR, Gleason ACR, Edwards CB, Gosnell JS, McDonald KC, Friedlander AM, Gaymer CF.
-  <span class="ttl">Spatial ecology of coral reefs at Rapa Nui (Easter Island): biotic mechanisms and environmental drivers of coral composition and dispersion along a wave exposure gradient.</span>
-  <span class="meta"><em>Marine Ecology Progress Series</em>. Published online 25 Aug 2026.</span>
+  <span class="ttl">Spatial ecology of coral reefs at Rapa Nui (Easter Island): drivers of coral composition and dispersion along a wave exposure gradient.</span>
+  <span class="meta"><em>Marine Ecology Progress Series</em> 798: meps15300.</span>
   <a class="doi" href="https://doi.org/10.3354/meps15300">doi:10.3354/meps15300</a></li>
 
 <li><span class="yr">2025</span>
@@ -61,14 +61,14 @@ Full citation details are also in my [CV](files/Herlan_CV.pdf). <!-- Add your Go
 </ul>
 ```
 
-## In revision
+## In press
 
 ```{=html}
 <ul class="pubs">
 <li>
   <strong>Herlan J</strong>, Staniczenko PPA, Smith TB, McDonald K, Gosnell JS, Manne L, Friedlander AM, Gaymer CF.
   <span class="ttl">First quantitative assessment of coral bleaching at Rapa Nui (Easter Island) during the 2014–2017 global thermal event reveals predominantly mild stress responses.</span>
-  <span class="meta"><em>Marine Biology</em>.</span><span class="status">Minor revision · resubmitted Aug 2026</span></li>
+  <span class="meta"><em>Marine Biology</em>.</span><span class="status">In press</span></li>
 </ul>
 ```
 

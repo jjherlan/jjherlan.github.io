@@ -34,7 +34,7 @@ website:
       - text: CV
         href: cv.qmd
   page-footer:
-    left: "© 2026 James J. Herlan · Last updated October 2026"
+    left: "© 2026 James J. Herlan · Last updated December 2026"
     right:
       - icon: envelope
         href: "mailto:jherlan@gradcenter.cuny.edu"
